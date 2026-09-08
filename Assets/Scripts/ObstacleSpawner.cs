@@ -3,9 +3,10 @@ using UnityEngine;
 
 public class ObstacleSpawner : MonoBehaviour
 {
-    [SerializeField] GameObject obstaclePrefab;
+    [SerializeField] GameObject[] obstaclePrefabs;
     [SerializeField] float obstacleSpawnTime = 1.0f;
-    int obstacleSpawned = 0;
+    [SerializeField] Transform obstacleParent;
+    [SerializeField] float spawnWidth = 4.0f; 
     void Start()
     {
         StartCoroutine(SpawnObstacleCoroutine());
@@ -13,11 +14,12 @@ public class ObstacleSpawner : MonoBehaviour
 
     IEnumerator SpawnObstacleCoroutine()
     {
-        while (obstacleSpawned < 5)
+        while (true)
         {
+            GameObject obstaclePrefab = obstaclePrefabs[Random.Range(0, obstaclePrefabs.Length)];
+            Vector3 spawnPosition = new Vector3(Random.Range(-spawnWidth, spawnWidth), transform.position.y, transform.position.z);
             yield return new WaitForSeconds(obstacleSpawnTime);
-            Instantiate(obstaclePrefab, transform.position, Quaternion.identity);
-            obstacleSpawned++;
+            Instantiate(obstaclePrefab, spawnPosition, Random.rotation);
         }
     }
 }
