@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8536188627439512555}
   - component: {fileID: -7434178526439825100}
+  - component: {fileID: -4505062294875655792}
   m_Layer: 0
   m_Name: Chunk Prefab
   m_TagString: Untagged
@@ -46,10 +47,38 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   fencePrefab: {fileID: 9032936288249673883, guid: 1aad8def46857284bbe5f832d800d673, type: 3}
+  applePrefab: {fileID: 4541692000208641987, guid: 66616becbca79874c8a11cb6e59b69e2, type: 3}
+  coinPrefab: {fileID: 6821625775162032080, guid: ad9225d18ec999d40bb1ef7ccb09f459, type: 3}
   lanes:
-  - -2.5
+  - -3
   - 0
-  - 2.5
+  - 3
+  appleSpawnChance: 0.3
+  coinSpawnChance: 0.5
+  coinSeprationLength: 2
+--- !u!136 &-4505062294875655792
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 543391148898319922}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.5
+  m_Height: 1
+  m_Direction: 1
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &2990679937151644130
 GameObject:
   m_ObjectHideFlags: 0
