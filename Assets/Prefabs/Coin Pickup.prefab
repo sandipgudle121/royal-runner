@@ -9,8 +9,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3849387418625128318}
-  - component: {fileID: 4003847078443651846}
   - component: {fileID: 5862299781783323408}
+  - component: {fileID: 6279860476416692998}
   m_Layer: 0
   m_Name: Coin Pickup
   m_TagString: Untagged
@@ -34,18 +34,6 @@ Transform:
   - {fileID: 4114442151665538764}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &4003847078443651846
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6821625775162032080}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9325e0e68bbd9de4ca2122338ecbb754, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!65 &5862299781783323408
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -67,6 +55,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 0.9832364, z: 0.3015231}
   m_Center: {x: 0, y: 0.7403859, z: 0.0027938485}
+--- !u!114 &6279860476416692998
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6821625775162032080}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb96f1bc3f773c34aa6ad5e6ab76c205, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &6840515873807155203
 GameObject:
   m_ObjectHideFlags: 0
