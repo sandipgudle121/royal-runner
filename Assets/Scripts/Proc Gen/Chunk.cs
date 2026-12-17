@@ -13,7 +13,7 @@ public class Chunk : MonoBehaviour
     [SerializeField] float coinSeprationLength = 2.0f;
 
     LevelGenerator levelGenerator;
-    ScoreManager scoreManager; 
+    ScoreManager scoreManager;
 
     void Start()
     {
@@ -24,13 +24,13 @@ public class Chunk : MonoBehaviour
 
     public void Init(LevelGenerator levelGenerator, ScoreManager scoreManager)
     {
-        this.levelGenerator = levelGenerator; 
+        this.levelGenerator = levelGenerator;
         this.scoreManager = scoreManager;
     }
 
     void SpawnFence()
     {
-        int fencesToSpawn = Random.Range(0, lanes.Length);
+        int fencesToSpawn = Random.Range(0, 2);
 
         for (int i = 0; i < fencesToSpawn; i++)
         {
@@ -47,7 +47,7 @@ public class Chunk : MonoBehaviour
 
         int selectedLane = SelectLane();
         Vector3 spawnPosition = new Vector3(lanes[selectedLane], transform.position.y, transform.position.z);
-        Apple newApple =  Instantiate(applePrefab, spawnPosition, Quaternion.identity, this.transform).GetComponent<Apple>();
+        Apple newApple = Instantiate(applePrefab, spawnPosition, Quaternion.identity, this.transform).GetComponent<Apple>();
         newApple.Init(levelGenerator);
 
     }
@@ -64,7 +64,7 @@ public class Chunk : MonoBehaviour
 
         for (int i = 0; i < coinsToSpawn; i++)
         {
-            float spawnPositionZ = topOfChunkPosition - (i*coinSeprationLength);
+            float spawnPositionZ = topOfChunkPosition - (i * coinSeprationLength);
             Vector3 spawnPosition = new Vector3(lanes[selectedLane], transform.position.y, spawnPositionZ);
             Coin newCoin = Instantiate(coinPrefab, spawnPosition, Quaternion.identity, this.transform).GetComponent<Coin>();
             newCoin.Init(scoreManager);
