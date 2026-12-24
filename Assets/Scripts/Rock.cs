@@ -9,7 +9,7 @@ public class Rock : MonoBehaviour
     [SerializeField] ParticleSystem collisionParticleSystem;
     [SerializeField] AudioSource boulderSmashAudio;
     [SerializeField] float collisionCooldown = 1.0f;
-    float collisionTimer = 0.0f;
+    float collisionTimer = 1.0f;
     void Awake()
     {
         cinemachineImpulseSource = GetComponent<CinemachineImpulseSource>();

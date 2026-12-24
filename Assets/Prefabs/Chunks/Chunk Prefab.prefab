@@ -53,7 +53,7 @@ MonoBehaviour:
   - -3
   - 0
   - 3
-  appleSpawnChance: 0.3
+  appleSpawnChance: 0.1
   coinSpawnChance: 0.5
   coinSeprationLength: 2
 --- !u!136 &-4505062294875655792
